@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Barbearia Exemplo Braga</title>
+<meta name="description" content="Barbearia em Braga: cortes, degradê e barba. Marque pelo WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--fundo:#131416;--painel:#1c1e21;--linha:#34363a;--texto:#eeeae2;--suave:#aaa69e;--ouro:#c8a96a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--fundo);color:var(--texto);font:400 1rem/1.65 Manrope,system-ui,sans-serif}
+h1,h2{font-family:"Bodoni Moda",Georgia,serif;font-weight:600;line-height:1.1}
+h1{font-size:clamp(2.4rem,7vw,4.8rem);max-width:14ch}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:1.5rem}
+.wrap{width:min(1040px,100% - 2.5rem);margin-inline:auto}
+header{min-height:88vh;display:flex;flex-direction:column;justify-content:center;position:relative;background:radial-gradient(ellipse at 80% 20%,#2a2b2f,var(--fundo) 65%);padding:4rem 0}
+/* Faixa inspirada no poste de barbeiro */
+header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:repeating-linear-gradient(135deg,var(--ouro) 0 14px,var(--fundo) 14px 28px,var(--texto) 28px 42px,var(--fundo) 42px 56px)}
+header p{color:var(--suave);font-size:1.15rem;margin:1.25rem 0 2rem}
+.botao{display:inline-block;align-self:flex-start;background:var(--ouro);color:#17130a;font-weight:600;text-decoration:none;padding:.9rem 1.6rem;border-radius:3px;border:1px solid var(--ouro)}
+.botao:hover{filter:brightness(1.1)}
+.botao.contorno{background:none;color:var(--ouro)}
+a:focus-visible{outline:3px solid var(--texto);outline-offset:3px}
+section{padding:4.5rem 0}
+section+section{border-top:1px solid var(--linha)}
+.cartoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;list-style:none}
+.cartoes li{background:var(--painel);border:1px solid var(--linha);border-top:3px solid var(--ouro);padding:1.75rem 1.5rem}
+.cartoes h3{font-size:1.05rem;font-weight:600}
+.cartoes strong{display:block;font:600 2.4rem "Bodoni Moda",Georgia,serif;color:var(--ouro);margin-top:1rem}
+.sobre p{max-width:62ch;color:var(--suave);font-size:1.1rem}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2rem;margin-bottom:2rem}
+.info p{border-left:2px solid var(--ouro);padding-left:1rem}
+address{font-style:normal}
+footer{border-top:1px solid var(--linha);padding:2rem 0 calc(6rem + env(safe-area-inset-bottom,0px));color:var(--suave);font-size:.85rem;text-align:center}
+.whatsapp{position:fixed;right:1.25rem;bottom:calc(1.25rem + env(safe-area-inset-bottom,0px));width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 18px #0008}
+@media (max-width:480px){header .botao{align-self:stretch;text-align:center}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap" style="display:flex;flex-direction:column">
+    <h1>Estilo, precisão e atendimento sem espera</h1>
+    <p>Barbearia Exemplo Braga — Braga, Portugal.</p>
+    <!-- Substituir "#" pela ligação do WhatsApp do cliente -->
+    <a class="botao" href="#">Marcar pelo WhatsApp</a>
+  </div>
+</header>
+
+<main>
+  <section id="servicos">
+    <div class="wrap">
+      <h2>Serviços</h2>
+      <ul class="cartoes">
+        <li><h3>Corte Clássico</h3><strong>15€</strong></li>
+        <li><h3>Degradê</h3><strong>16€</strong></li>
+        <li><h3>Barba</h3><strong>10€</strong></li>
+        <li><h3>Corte + Barba</h3><strong>22€</strong></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="sobre" class="sobre">
+    <div class="wrap">
+      <h2>Sobre nós</h2>
+      <p>Na Barbearia Exemplo Braga, juntamos as técnicas clássicas de barbearia aos estilos atuais. Cuidamos de cada corte e de cada barba com atenção ao detalhe, num ambiente tranquilo e acolhedor, para que saia com a confiança em dia.</p>
+    </div>
+  </section>
+
+  <section id="localizacao">
+    <div class="wrap">
+      <h2>Horário e Localização</h2>
+      <div class="info">
+        <p>Segunda a Sábado, 09h às 20h.<br>Domingo: Fechado</p>
+        <p><span>Rua Exemplo 100, Braga, Portugal</span></p>
+      </div>
+      <!-- Substituir "#" pela ligação do Google Maps -->
+      <a class="botao contorno" href="#">Ver no Google Maps</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Desenvolvido por LusoWeb Studio</div>
+</footer>
+
+<a class="whatsapp" href="#" aria-label="Contactar pelo WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M3 21l1.6-4.7A9 9 0 1 1 7.8 19.5z"/>
+    <path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l.5-1.8-2.2-1-1 1c-1.2-.5-2-1.4-2.5-2.5l1-1-1-2.2z"/>
+  </svg>
+</a>
+
+</body>
+</html>
